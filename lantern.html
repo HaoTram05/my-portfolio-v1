@@ -40,10 +40,10 @@
 
         /* Lantern 3D Styles */
         .lantern-wrapper {
-            perspective: 1000px;
+            perspective: 1200px;
             margin: 2rem auto;
-            width: 250px;
-            height: 250px;
+            width: 300px;
+            height: 300px;
         }
 
         .lantern {
@@ -51,7 +51,7 @@
             height: 100%;
             position: relative;
             transform-style: preserve-3d;
-            animation: rotateLantern 3s linear infinite;
+            animation: rotateLantern 4s linear infinite;
         }
 
         .lantern.paused {
@@ -60,10 +60,10 @@
 
         @keyframes rotateLantern {
             0% {
-                transform: rotateY(0deg);
+                transform: rotateY(0deg) rotateX(-20deg);
             }
             100% {
-                transform: rotateY(360deg);
+                transform: rotateY(360deg) rotateX(-20deg);
             }
         }
 
@@ -87,32 +87,32 @@
         }
 
         .face-1 {
-            transform: rotateY(0deg) translateZ(125px);
+            transform: rotateY(0deg) translateZ(180px);
             background-image: url('images/anh1.jpg');
         }
 
         .face-2 {
-            transform: rotateY(60deg) translateZ(125px);
+            transform: rotateY(60deg) translateZ(180px);
             background-image: url('images/anh2.jpg');
         }
 
         .face-3 {
-            transform: rotateY(120deg) translateZ(125px);
+            transform: rotateY(120deg) translateZ(180px);
             background-image: url('images/anh3.jpg');
         }
 
         .face-4 {
-            transform: rotateY(180deg) translateZ(125px);
+            transform: rotateY(180deg) translateZ(180px);
             background-image: url('images/anh4.jpg');
         }
 
         .face-5 {
-            transform: rotateY(240deg) translateZ(125px);
+            transform: rotateY(240deg) translateZ(180px);
             background-image: url('images/anh5.jpg');
         }
 
         .face-6 {
-            transform: rotateY(300deg) translateZ(125px);
+            transform: rotateY(300deg) translateZ(180px);
             background-image: url('images/avatar.jpg');
         }
 
